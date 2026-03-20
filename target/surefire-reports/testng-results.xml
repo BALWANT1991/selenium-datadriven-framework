@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-11T17:21:05 IST" name="Selenium DataDriven Suite" finished-at="2026-03-11T17:21:23 IST" duration-ms="17669">
+    <groups>
+    </groups>
+    <test started-at="2026-03-11T17:21:05 IST" name="Login Tests" finished-at="2026-03-11T17:21:23 IST" duration-ms="17669">
+      <class name="com.balwantsingh.automation.tests.LoginTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:05 IST" name="beforeSuite" finished-at="2026-03-11T17:21:05 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:06 IST" name="setUp" finished-at="2026-03-11T17:21:14 IST" duration-ms="7860" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.balwantsingh.automation.tests.LoginTest.loginScenarios(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:14 IST" name="loginScenarios" data-provider="loginData" finished-at="2026-03-11T17:21:16 IST" duration-ms="2199" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tomsmith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SuperSecretPassword!]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[You logged into a secure area!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginScenarios -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:16 IST" name="tearDown" finished-at="2026-03-11T17:21:16 IST" duration-ms="209" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginScenarios status=SUCCESS method=LoginTest.loginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:16 IST" name="setUp" finished-at="2026-03-11T17:21:21 IST" duration-ms="5033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.balwantsingh.automation.tests.LoginTest.loginScenarios(java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:21 IST" name="loginScenarios" data-provider="loginData" finished-at="2026-03-11T17:21:23 IST" duration-ms="1491" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tomsmith111]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SuperSecretPassword!111]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Your username is invalid!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginScenarios -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:23 IST" name="tearDown" finished-at="2026-03-11T17:21:23 IST" duration-ms="203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginScenarios status=SUCCESS method=LoginTest.loginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.balwantsingh.automation.tests.LoginTest@31e3250d]" started-at="2026-03-11T17:21:23 IST" name="afterSuite" finished-at="2026-03-11T17:21:23 IST" duration-ms="545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.balwantsingh.automation.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+  </suite> <!-- Selenium DataDriven Suite -->
+</testng-results>

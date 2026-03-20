@@ -1,0 +1,21 @@
+2026-03-20 15:28:45 INFO  TestListener - Suite started: Selenium DataDriven Suite
+2026-03-20 15:28:45 INFO  LoginTest - ===== Test Suite Start =====
+2026-03-20 15:28:46 INFO  DriverFactory - Initializing WebDriver: chrome
+2026-03-20 15:29:07 INFO  LoginTest - Navigated to: https://the-internet.herokuapp.com/login
+2026-03-20 15:29:07 INFO  TestListener - Test start: com.balwantsingh.automation.tests.LoginTest.loginScenarios
+2026-03-20 15:29:07 INFO  LoginPage - Entered username: tomsmith
+2026-03-20 15:29:07 INFO  LoginPage - Entered password: ******
+2026-03-20 15:29:09 INFO  LoginPage - Clicked Login button
+2026-03-20 15:29:10 INFO  LoginPage - Clicked Logout button
+2026-03-20 15:29:10 INFO  TestListener - Test passed: loginScenarios
+2026-03-20 15:29:10 INFO  DriverFactory - Quitting WebDriver
+2026-03-20 15:29:10 INFO  DriverFactory - Initializing WebDriver: chrome
+2026-03-20 15:29:40 INFO  LoginTest - Navigated to: https://the-internet.herokuapp.com/login
+2026-03-20 15:29:40 INFO  TestListener - Test start: com.balwantsingh.automation.tests.LoginTest.loginScenarios
+2026-03-20 15:29:41 INFO  LoginPage - Entered username: tomsmith111
+2026-03-20 15:29:41 INFO  LoginPage - Entered password: ******
+2026-03-20 15:29:42 INFO  LoginPage - Clicked Login button
+2026-03-20 15:29:42 INFO  TestListener - Test passed: loginScenarios
+2026-03-20 15:29:42 INFO  DriverFactory - Quitting WebDriver
+2026-03-20 15:29:42 INFO  LoginTest - ===== Test Suite End =====
+2026-03-20 15:29:42 INFO  TestListener - Suite finished: Selenium DataDriven Suite
